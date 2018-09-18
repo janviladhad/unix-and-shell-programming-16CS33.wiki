@@ -20,7 +20,7 @@ explanation of output-
 
 description-
 
-image link-
+image link-![vdir -si](IMG-20180917-WA0008.jpg	)
 
 explanation of output-
 
