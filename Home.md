@@ -13,7 +13,8 @@ explanation of output -
 
 description- moves cursor to the left one character
 
-image link-
+image link-![vdir - h](IMG-20180917-WA0010.jpg)
+
 explanation of output-
 
 3)user command: vdir-si
