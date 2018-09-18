@@ -37,6 +37,6 @@ explanation of output-
 
 description-inserts the text before the current cursor location 
 
-image link-
+image link-![vdir - i]( IMG-20180917-WA0012.jpg	)
 
 explanation of output-
