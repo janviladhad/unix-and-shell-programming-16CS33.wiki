@@ -29,7 +29,7 @@ explanation of output-
 
 description-moves the cursor to right one character 
 
-image link-
+image link-![vdir - H](IMG-20180917-WA0011.jpg)
 
 explanation of output-
 
