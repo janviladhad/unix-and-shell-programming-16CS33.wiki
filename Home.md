@@ -5,7 +5,7 @@ Welcome to the unix-and-shell-programming-16CS33 wiki!
 
 description- this option moves the cursor to the last line in the file.
 
-image link-
+image link-![vdir -G](IMG-20180917-WA0009.jpg	)
 
 explanation of output -
 
